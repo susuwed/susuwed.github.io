@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Song+Myung&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap">
-<link rel="stylesheet" href="site.css?v=12131947">
+<link rel="stylesheet" href="site.css?v=12132002">
 </head>
 <body>
 
@@ -80,6 +80,10 @@
     </div>
   </section>
 
+  <section class="iris" id="iris" aria-label="카메라 조리개가 열리는 움직임">
+    <div class="iris-pin"><canvas id="iris-cv" aria-hidden="true"></canvas></div>
+  </section>
+
   <section class="films" id="films" aria-labelledby="films-h">
     <div class="films-pin">
       <div class="films-head wrap">
@@ -98,13 +102,18 @@
         <p>찍고, 고르고, 다듬어서 바로 쓸 수 있게 드려요.</p>
       </div>
       <ul class="svc" id="svc">
-        <li data-i="0"><h3>가게 홍보 영상</h3><p>음식이 나오는 순간, 손님이 웃는 순간을 담아요.</p></li>
-        <li data-i="1"><h3>메뉴와 제품 사진</h3><p>배달 앱과 SNS에 바로 올릴 수 있게 찍어요.</p></li>
-        <li data-i="2"><h3>행사와 공연 기록</h3><p>다시 오지 않는 장면을 놓치지 않고 남겨요.</p></li>
-        <li data-i="3"><h3>짧은 세로 영상</h3><p>릴스와 쇼츠에 맞게 짧고 재미있게 만들어요.</p></li>
+        <li data-i="0"><canvas class="svc-ico" data-obj="camera" aria-hidden="true"></canvas><h3>가게 홍보 영상</h3><p>음식이 나오는 순간, 손님이 웃는 순간을 담아요.</p></li>
+        <li data-i="1"><canvas class="svc-ico" data-obj="plate" aria-hidden="true"></canvas><h3>메뉴와 제품 사진</h3><p>배달 앱과 SNS에 바로 올릴 수 있게 찍어요.</p></li>
+        <li data-i="2"><canvas class="svc-ico" data-obj="mic" aria-hidden="true"></canvas><h3>행사와 공연 기록</h3><p>다시 오지 않는 장면을 놓치지 않고 남겨요.</p></li>
+        <li data-i="3"><canvas class="svc-ico" data-obj="phone" aria-hidden="true"></canvas><h3>짧은 세로 영상</h3><p>릴스와 쇼츠에 맞게 짧고 재미있게 만들어요.</p></li>
       </ul>
     </div>
     <div class="float-img" aria-hidden="true"><img alt="" id="float-img"></div>
+  </section>
+
+  <section class="parade" aria-label="카메라, 필름, 슬레이트, 조명, 마이크 같은 촬영 도구들이 흘러가는 움직임">
+    <canvas id="parade-cv" aria-hidden="true"></canvas>
+    <p class="parade-note latin" aria-hidden="true">tools of a slightly suspicious trade</p>
   </section>
 
   <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
@@ -211,6 +220,6 @@
   </div>
 </dialog>
 
-<script type="module" src="app.js?v=12131947"></script>
+<script type="module" src="app.js?v=12132002"></script>
 </body>
 </html>
