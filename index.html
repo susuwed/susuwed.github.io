@@ -4,96 +4,171 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>수상한 수요일</title>
-<meta name="claude:search" content="수상한 수요일 영상·사진 스튜디오의 홈페이지. 로고 글자가 튀어나와 조립되는 첫 화면, 영상과 사진 작업, 하는 일, 네이버 블로그 바로가기, 촬영 문의 양식이 있다. 선글라스 낀 캐릭터가 곳곳에서 숨어 엿보는 장난스러운 포트폴리오 사이트.">
-<meta name="description" content="아무도 모르게 조금 수상해지고, 누구에게나 꽤 다정해지는 수요일. 가게와 사람을 찍는 영상·사진 스튜디오 수상한 수요일.">
+<meta name="description" content="아무도 모르게 조금 수상해지고, 누구에게나 꽤 다정해지는 수요일. 거제에서 가게와 사람을 찍는 영상·사진 스튜디오 수상한 수요일.">
 <meta property="og:title" content="수상한 수요일">
 <meta property="og:description" content="아무도 모르게 조금 수상해지고, 누구에게나 꽤 다정해지는 수요일">
+<meta property="og:image" content="https://susuwed.github.io/reel_poster.jpg">
+<meta name="theme-color" content="#F3F0EB">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Song+Myung&display=swap">
-<link rel="stylesheet" href="site.css?v=12131927">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Song+Myung&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap">
+<link rel="stylesheet" href="site.css?v=12131947">
 </head>
 <body>
 
-<nav class="nav" aria-label="주 메뉴">
-  <div class="container">
-    <a class="mark" href="#top" aria-label="수상한 수요일 처음으로"></a>
-    <div class="links">
-      <a href="#film">영상</a>
-      <a href="#photo">사진</a>
-      <a href="#work">하는 일</a>
-      <a href="#ask-sec">문의</a>
-      <a class="pill-blog" href="https://blog.naver.com/na-smile" target="_blank" rel="noopener">블로그</a>
-    </div>
-  </div>
-</nav>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
 
-<header class="hero" id="top">
-  <h1 class="visually-hidden">수상한 수요일</h1>
-  <canvas id="hero-canvas" aria-label="수상한 수요일 로고가 글자 조각으로 흩어졌다가 조립되는 움직임. 누르면 다시 재생해요." role="img"></canvas>
-  <noscript><p class="noscript-logo">수상한 수요일</p></noscript>
-  <div class="hero-bottom">
-    <p class="hero-line">거제에서 가게와 사람을 찍는 영상·사진 스튜디오</p>
-    <div class="actions">
-      <a class="btn" href="#ask-sec">촬영 문의하기</a>
-      <a class="link-quiet" href="#film">작업 먼저 보기</a>
-    </div>
-  </div>
+<header class="nav" id="nav">
+  <a class="mark" href="#top" aria-label="수상한 수요일 처음으로"></a>
+  <nav class="links" aria-label="주 메뉴">
+    <a href="#films">작업</a>
+    <a href="#services">하는 일</a>
+    <a href="#photos">사진</a>
+    <a href="#ask">문의</a>
+  </nav>
 </header>
+<a class="pill-blog" href="https://blog.naver.com/na-smile" target="_blank" rel="noopener">블로그</a>
 
-<main>
-  <section class="film band" id="film" aria-labelledby="film-h">
-    <div class="container">
-      <div class="head">
-        <h2 id="film-h">수상한 영상</h2>
-        <p>가게의 하루, 행사의 순간, 사람의 얼굴. 직접 찍고 편집했어요.</p>
+<div class="cursor" aria-hidden="true"><div class="cursor-dot"><span class="cursor-label"></span></div></div>
+<div class="grain" aria-hidden="true"></div>
+
+<section class="hero" id="top" aria-label="수상한 수요일">
+  <div class="hero-in">
+    <h1 class="visually-hidden">수상한 수요일</h1>
+    <canvas id="hero-canvas" role="img" aria-label="수상한 수요일 로고가 글자 조각으로 흩어졌다가 조립되는 움직임. 누르면 다시 재생해요."></canvas>
+    <noscript><p class="noscript-logo">수상한 수요일</p></noscript>
+    <div class="hero-foot">
+      <p class="latin">mercoledì misterioso</p>
+      <div class="hero-cta">
+        <p class="hero-line">거제에서 가게와 사람을 찍는 영상·사진 스튜디오</p>
+        <div class="actions">
+          <a class="btn" href="#ask">촬영 문의하기</a>
+          <a class="btn-ghost" href="#films">작업 보기</a>
+        </div>
       </div>
-      <div class="reel" id="reel"></div>
+      <p class="scroll-cue" aria-hidden="true"><span></span></p>
+    </div>
+  </div>
+</section>
+
+<main id="main">
+
+  <section class="reel" id="reel" aria-label="쇼릴">
+    <div class="reel-pin">
+      <div class="reel-frame">
+        <video id="reel-video" src="reel.mp4" poster="reel_poster.jpg" muted loop playsinline preload="metadata" aria-label="수상한 수요일 작업 장면 모음"></video>
+        <div class="reel-shade"></div>
+        <div class="reel-copy">
+          <p class="reel-kicker latin">showreel 2026</p>
+          <p class="reel-line">작은 가게의 하루를,<br>영화처럼.</p>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="photo band" id="photo" aria-labelledby="photo-h">
-    <div class="container">
-      <div class="head">
-        <h2 id="photo-h">몰래 찍은 사진</h2>
-        <p><span class="drag-hint">사진을 끌어서 옮겨 보세요. </span>누르면 크게 보여요.</p>
+  <section class="manifesto" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <h2 id="about-h" class="visually-hidden">수상한 수요일 소개</h2>
+      <p class="big-quote" id="quote">아무도 모르게 조금 수상해지고, 누구에게나 꽤 다정해지는 수요일.</p>
+      <div class="about-row">
+        <p class="latin about-latin">mercoledì<br>misterioso</p>
+        <div class="about-text">
+          <p>수상한 수요일은 거제에서 영상과 사진을 찍는 작은 스튜디오예요. 첫 손님이 오기 전의 가게, 음식이 막 나오는 찰나, 사람들이 웃는 순간을 오래 들여다보고 남깁니다.</p>
+          <p class="sign">나윤미, 수상한 수요일 대표</p>
+        </div>
       </div>
-      <div class="board-wrap"><div class="board" id="board"></div></div>
     </div>
   </section>
 
-  <section class="work band" id="work" aria-labelledby="work-h">
-    <div class="container">
-      <div class="head"><h2 id="work-h">이런 걸 찍어요</h2></div>
-      <ul class="rows">
-        <li><h3>가게 홍보 영상</h3><p>음식이 나오는 순간, 손님이 웃는 순간을 담아요.</p></li>
-        <li><h3>메뉴와 제품 사진</h3><p>배달 앱과 SNS에 바로 올릴 수 있게 찍어요.</p></li>
-        <li><h3>행사와 공연 기록</h3><p>다시 오지 않는 장면을 놓치지 않고 남겨요.</p></li>
-        <li><h3>짧은 세로 영상</h3><p>릴스와 쇼츠에 맞게 짧고 재미있게 만들어요.</p></li>
+  <section class="films" id="films" aria-labelledby="films-h">
+    <div class="films-pin">
+      <div class="films-head wrap">
+        <h2 id="films-h">작업</h2>
+        <p class="films-count latin" id="films-count"></p>
+      </div>
+      <div class="films-track" id="films-track"></div>
+      <div class="films-bar wrap" aria-hidden="true"><span id="films-progress"></span></div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="services-h">하는 일</h2>
+        <p>찍고, 고르고, 다듬어서 바로 쓸 수 있게 드려요.</p>
+      </div>
+      <ul class="svc" id="svc">
+        <li data-i="0"><h3>가게 홍보 영상</h3><p>음식이 나오는 순간, 손님이 웃는 순간을 담아요.</p></li>
+        <li data-i="1"><h3>메뉴와 제품 사진</h3><p>배달 앱과 SNS에 바로 올릴 수 있게 찍어요.</p></li>
+        <li data-i="2"><h3>행사와 공연 기록</h3><p>다시 오지 않는 장면을 놓치지 않고 남겨요.</p></li>
+        <li data-i="3"><h3>짧은 세로 영상</h3><p>릴스와 쇼츠에 맞게 짧고 재미있게 만들어요.</p></li>
       </ul>
     </div>
+    <div class="float-img" aria-hidden="true"><img alt="" id="float-img"></div>
   </section>
 
-  <section class="blog band" id="blog" aria-labelledby="blog-h">
-    <div class="container">
-      <div class="head">
-        <h2 id="blog-h">촬영 뒷이야기</h2>
-        <p>현장 사진과 작업 이야기는 블로그에 차곡차곡 올려요.</p>
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+  <section class="photos" id="photos" aria-labelledby="photos-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="photos-h">사진</h2>
+        <p>눌러서 크게 보세요.</p>
       </div>
+      <div class="cols" id="cols"></div>
+    </div>
+  </section>
+
+  <section class="process" id="process" aria-labelledby="process-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="process-h">이렇게 진행해요</h2>
+        <p>처음이셔도 괜찮아요. 하나씩 같이 정해요.</p>
+      </div>
+      <div class="steps-line" aria-hidden="true"><span id="steps-line"></span></div>
+      <ol class="steps">
+        <li><span class="latin">i</span><h3>문의</h3><p>아래 양식에 하고 싶은 것을 편하게 적어 주세요.</p></li>
+        <li><span class="latin">ii</span><h3>기획</h3><p>통화로 쓰실 곳과 분위기, 날짜를 함께 정해요.</p></li>
+        <li><span class="latin">iii</span><h3>촬영</h3><p>약속한 날, 가게와 사람을 찾아가 찍어요.</p></li>
+        <li><span class="latin">iv</span><h3>편집과 수정</h3><p>고른 장면을 다듬고, 의견을 듣고 고쳐요.</p></li>
+        <li><span class="latin">v</span><h3>전달</h3><p>바로 올릴 수 있는 크기와 형식으로 드려요.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="blog" id="blog" aria-labelledby="blog-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="blog-h">나방긋 블로그</h2>
+        <p>여행과 맛집, 찍고 다닌 이야기를 블로그에 올려요.</p>
+      </div>
+      <div class="posts" id="posts"></div>
       <a class="blog-btn" href="https://blog.naver.com/na-smile" target="_blank" rel="noopener">
-        <div><strong>네이버 블로그 바로가기</strong><span>blog.naver.com/na-smile</span></div>
-        <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span><strong>네이버 블로그 바로가기</strong><em>blog.naver.com/na-smile</em></span>
+        <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
     </div>
   </section>
 
-  <section class="talk band" id="ask-sec" aria-labelledby="ask-h">
-    <div class="container talk-grid">
-      <div>
-        <h2 id="ask-h">촬영 문의</h2>
-        <p class="lead">편하게 남겨 주세요. 적어 주신 연락처로 답장 드려요.</p>
+  <section class="faq" id="faq" aria-labelledby="faq-h">
+    <div class="wrap faq-grid">
+      <h2 id="faq-h">자주 묻는 것</h2>
+      <div class="qa">
+        <details><summary>비용은 얼마인가요?</summary><p>촬영 범위와 편집 분량에 따라 달라요. 문의를 남겨 주시면 하고 싶은 것에 맞춰 견적을 드려요.</p></details>
+        <details><summary>영상과 사진을 한 번에 맡길 수 있나요?</summary><p>네. 한 번 방문해서 영상과 사진을 함께 찍을 수 있어요. 문의할 때 '영상과 사진'을 골라 주세요.</p></details>
+        <details><summary>촬영 전에 무엇을 준비하면 되나요?</summary><p>평소 모습 그대로면 충분해요. 꼭 보여주고 싶은 메뉴나 공간이 있으면 미리 알려 주세요.</p></details>
+        <details><summary>거제 말고 다른 지역도 가나요?</summary><p>거제에서 주로 활동해요. 다른 지역은 문의를 남겨 주시면 일정과 함께 안내드려요.</p></details>
       </div>
-      <form class="form" id="ask" novalidate>
+    </div>
+  </section>
+
+  <section class="ask" id="ask" aria-labelledby="ask-h">
+    <div class="wrap ask-grid">
+      <div class="ask-side">
+        <h2 id="ask-h">촬영 문의</h2>
+        <p>편하게 남겨 주세요.<br>적어 주신 연락처로 답장 드려요.</p>
+      </div>
+      <form class="form" id="ask-form" novalidate>
         <div class="two">
           <div class="field"><label for="f-name">이름 또는 가게 이름</label><input id="f-name" name="name" autocomplete="name" required></div>
           <div class="field"><label for="f-contact">답장 받을 메일이나 전화번호</label><input id="f-contact" name="contact" autocomplete="email" required></div>
@@ -107,7 +182,7 @@
             <label><input type="radio" name="kind" value="기타"><span>기타</span></label>
           </div>
         </fieldset>
-        <div class="field"><label for="f-msg">문의 내용</label><textarea id="f-msg" name="message" placeholder="가게 이름, 원하는 날짜, 쓰실 곳(SNS, 배달 앱 등)을 적어 주시면 답이 빨라요." required></textarea></div>
+        <div class="field"><label for="f-msg">문의 내용</label><textarea id="f-msg" name="message" rows="5" placeholder="가게 이름, 원하는 날짜, 쓰실 곳(SNS, 배달 앱 등)을 적어 주시면 답이 빨라요." required></textarea></div>
         <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="send"><button class="btn" type="submit">보내기</button><p class="msg" id="ask-msg" role="status" aria-live="polite"></p></div>
       </form>
@@ -117,8 +192,9 @@
 
 <footer class="foot">
   <canvas class="outro" id="outro" role="img" aria-label="코트를 뒤집어쓴 수요 씨가 손을 흔들고, 고양이가 '어쩐지 수상한 수요일에 만나요' 글자 위를 걸어가요."></canvas>
-  <div class="container legal">
+  <div class="foot-bar wrap">
     <p>© 2026 수상한 수요일</p>
+    <p class="latin">mercoledì misterioso</p>
     <a href="https://blog.naver.com/na-smile" target="_blank" rel="noopener">네이버 블로그</a>
   </div>
 </footer>
@@ -126,7 +202,7 @@
 <dialog class="lb" id="lb" aria-label="크게 보기">
   <div class="stage" id="lb-stage"></div>
   <div class="lb-bar">
-    <span class="count" id="lb-count"></span>
+    <span class="count latin" id="lb-count"></span>
     <div class="ctrl">
       <button class="round" id="lb-prev" type="button" aria-label="이전"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
       <button class="round" id="lb-next" type="button" aria-label="다음"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
@@ -135,6 +211,6 @@
   </div>
 </dialog>
 
-<script type="module" src="app.js?v=12131927"></script>
+<script type="module" src="app.js?v=12131947"></script>
 </body>
 </html>
