@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&family=Gowun+Batang:wght@400;700&family=Song+Myung&family=Courier+Prime:wght@400;700&display=swap">
-<link rel="stylesheet" href="site.css?v=12132053">
+<link rel="stylesheet" href="site.css?v=12132113">
 </head>
 <body>
 
@@ -56,13 +56,15 @@
   <section class="reel" id="reel" aria-label="쇼릴">
     <div class="reel-pin">
       <div class="reel-frame">
-        <video id="reel-video" src="reel.mp4" poster="reel_poster.jpg" muted loop playsinline preload="metadata" aria-label="수상한 수요일 작업 장면 모음"></video>
+        <video id="reel-video" src="reel.mp4?v=2" poster="reel_poster.jpg?v=2" muted loop playsinline preload="metadata" aria-label="수상한 수요일 작업 장면 모음"></video>
         <div class="reel-shade"></div>
+        <div class="reel-bar reel-bar-top" aria-hidden="true"><span class="latin">mercoledì misterioso</span><span class="latin">showreel 2026</span></div>
         <div class="reel-copy">
-          <p class="reel-kicker latin">showreel 2026</p>
           <p class="reel-line">작은 가게의 하루를,<br>영화처럼.</p>
         </div>
+        <div class="reel-bar reel-bar-bottom" aria-hidden="true"><span class="latin reel-tc" id="reel-tc">00:00:00:00</span><span class="reel-scene"><span class="latin" id="reel-no">01</span><span id="reel-what">풀빌라</span></span></div>
       </div>
+      <canvas id="lens-cv" aria-hidden="true"></canvas>
     </div>
   </section>
 
@@ -78,10 +80,6 @@
         </div>
       </div>
     </div>
-  </section>
-
-  <section class="iris" id="iris" aria-label="카메라 조리개가 열리는 움직임">
-    <div class="iris-pin"><canvas id="iris-cv" aria-hidden="true"></canvas></div>
   </section>
 
   <section class="films" id="films" aria-labelledby="films-h">
@@ -220,6 +218,6 @@
   </div>
 </dialog>
 
-<script type="module" src="app.js?v=12132053"></script>
+<script type="module" src="app.js?v=12132113"></script>
 </body>
 </html>
