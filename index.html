@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>수상한 수요일</title>
+<meta name="claude:search" content="수상한 수요일 영상·사진 스튜디오의 홈페이지. 로고 글자가 튀어나와 조립되는 첫 화면, 영상과 사진 작업, 하는 일, 네이버 블로그 바로가기, 촬영 문의 양식이 있다. 선글라스 낀 캐릭터가 곳곳에서 숨어 엿보는 장난스러운 포트폴리오 사이트.">
+<meta name="description" content="아무도 모르게 조금 수상해지고, 누구에게나 꽤 다정해지는 수요일. 가게와 사람을 찍는 영상·사진 스튜디오 수상한 수요일.">
+<meta property="og:title" content="수상한 수요일">
+<meta property="og:description" content="아무도 모르게 조금 수상해지고, 누구에게나 꽤 다정해지는 수요일">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Song+Myung&display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="주 메뉴">
+  <div class="container">
+    <a class="mark" href="#top" aria-label="수상한 수요일 처음으로"></a>
+    <div class="links">
+      <a href="#film">영상</a>
+      <a href="#photo">사진</a>
+      <a href="#work">하는 일</a>
+      <a href="#ask-sec">문의</a>
+      <a class="pill-blog" href="https://blog.naver.com/na-smile" target="_blank" rel="noopener">블로그</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <h1 class="visually-hidden">수상한 수요일</h1>
+  <canvas id="hero-canvas" aria-label="수상한 수요일 로고가 글자 조각으로 흩어졌다가 조립되는 움직임. 누르면 다시 재생해요." role="img"></canvas>
+  <noscript><p class="noscript-logo">수상한 수요일</p></noscript>
+  <div class="hero-bottom">
+    <p class="hero-line">거제에서 가게와 사람을 찍는 영상·사진 스튜디오</p>
+    <div class="actions">
+      <a class="btn" href="#ask-sec">촬영 문의하기</a>
+      <a class="link-quiet" href="#film">작업 먼저 보기</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="film band" id="film" aria-labelledby="film-h">
+    <div class="container">
+      <div class="head">
+        <h2 id="film-h">수상한 영상</h2>
+        <p>가게의 하루, 행사의 순간, 사람의 얼굴. 직접 찍고 편집했어요.</p>
+      </div>
+      <div class="reel" id="reel"></div>
+    </div>
+  </section>
+
+  <section class="photo band" id="photo" aria-labelledby="photo-h">
+    <div class="container">
+      <div class="head">
+        <h2 id="photo-h">몰래 찍은 사진</h2>
+        <p>사진을 끌어서 옮겨 보세요. 누르면 크게 보여요.</p>
+      </div>
+      <div class="board-wrap"><div class="board" id="board"></div></div>
+    </div>
+  </section>
+
+  <section class="work band" id="work" aria-labelledby="work-h">
+    <div class="container">
+      <div class="head"><h2 id="work-h">이런 걸 찍어요</h2></div>
+      <ul class="rows">
+        <li><h3>가게 홍보 영상</h3><p>음식이 나오는 순간, 손님이 웃는 순간을 담아요.</p></li>
+        <li><h3>메뉴와 제품 사진</h3><p>배달 앱과 SNS에 바로 올릴 수 있게 찍어요.</p></li>
+        <li><h3>행사와 공연 기록</h3><p>다시 오지 않는 장면을 놓치지 않고 남겨요.</p></li>
+        <li><h3>짧은 세로 영상</h3><p>릴스와 쇼츠에 맞게 짧고 재미있게 만들어요.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="blog band" id="blog" aria-labelledby="blog-h">
+    <div class="container">
+      <div class="head">
+        <h2 id="blog-h">촬영 뒷이야기</h2>
+        <p>현장 사진과 작업 이야기는 블로그에 차곡차곡 올려요.</p>
+      </div>
+      <a class="blog-btn" href="https://blog.naver.com/na-smile" target="_blank" rel="noopener">
+        <div><strong>네이버 블로그 바로가기</strong><span>blog.naver.com/na-smile</span></div>
+        <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="talk band" id="ask-sec" aria-labelledby="ask-h">
+    <div class="container talk-grid">
+      <div>
+        <h2 id="ask-h">촬영 문의</h2>
+        <p class="lead">편하게 남겨 주세요. 적어 주신 연락처로 답장 드려요.</p>
+      </div>
+      <form class="form" id="ask" novalidate>
+        <div class="two">
+          <div class="field"><label for="f-name">이름 또는 가게 이름</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="f-contact">답장 받을 메일이나 전화번호</label><input id="f-contact" name="contact" autocomplete="email" required></div>
+        </div>
+        <fieldset class="field">
+          <legend>어떤 촬영인가요</legend>
+          <div class="chips">
+            <label><input type="radio" name="kind" value="영상" checked><span>영상</span></label>
+            <label><input type="radio" name="kind" value="사진"><span>사진</span></label>
+            <label><input type="radio" name="kind" value="영상과 사진"><span>영상과 사진</span></label>
+            <label><input type="radio" name="kind" value="기타"><span>기타</span></label>
+          </div>
+        </fieldset>
+        <div class="field"><label for="f-msg">문의 내용</label><textarea id="f-msg" name="message" placeholder="가게 이름, 원하는 날짜, 쓰실 곳(SNS, 배달 앱 등)을 적어 주시면 답이 빨라요." required></textarea></div>
+        <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="send"><button class="btn" type="submit">보내기</button><p class="msg" id="ask-msg" role="status" aria-live="polite"></p></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <canvas class="outro" id="outro" role="img" aria-label="코트를 뒤집어쓴 수요 씨가 손을 흔들고, 고양이가 '어쩐지 수상한 수요일에 만나요' 글자 위를 걸어가요."></canvas>
+  <div class="container legal">
+    <p>© 2026 수상한 수요일</p>
+    <a href="https://blog.naver.com/na-smile" target="_blank" rel="noopener">네이버 블로그</a>
+  </div>
+</footer>
+
+<dialog class="lb" id="lb" aria-label="크게 보기">
+  <div class="stage" id="lb-stage"></div>
+  <div class="lb-bar">
+    <span class="count" id="lb-count"></span>
+    <div class="ctrl">
+      <button class="round" id="lb-prev" type="button" aria-label="이전"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="round" id="lb-next" type="button" aria-label="다음"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      <button class="round" id="lb-close" type="button" aria-label="닫기"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </div>
+</dialog>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
